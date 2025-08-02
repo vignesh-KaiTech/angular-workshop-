@@ -1,0 +1,185 @@
+home.component.html
+<p class="red">ANGULAR PROJECT WORKSHOP
+    <input type="search" class="search-box"> <button type="search" class="search-btn">search</button>
+</p>
+<div class="btn-group">
+    <button type="Homepage" class="Home-btn">Home </button>
+    <button type="Account" class="Account-btn">Account</button>
+</div>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title> Login Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login-container {
+            background-color: #fff;
+            padding: 25px 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .login-container h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .login-container label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .login-container button {
+            width: 48%;
+            padding: 10px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .login-btn {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .reset-btn {
+            background-color: #f44336;
+            color: white;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <img src="assets/images/business.jpg" class="image-container" alt="background Picture">
+    </div>
+
+    <div class="login-container">
+        <h2>Login</h2>
+        <form>
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <div class="btn-group">
+                <button type="submit" class="login-btn">Login</button>
+                <button type="reset" class="reset-btn">Reset</button>
+
+            </div>
+        </form>
+    </div>
+</body>
+<footer>
+    <h4>Contact us</h4>
+
+</footer>
+
+</html>
+..................
+home.component.css
+.red {
+    color: blue;
+    text-align: center;
+    background-color: beige;
+    background-size: 10px;
+    margin-top: 30px;
+    font-size: 30px;
+    border: left radius 8px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    margin-left: 100px;
+    padding: 5px;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+.search-box {
+    padding: 5px;
+    margin-left: 3px;
+    margin-right: 3px;
+    border-radius: 3px;
+    margin-bottom: 3px;
+    margin-top: 3px;
+}
+.search-btn {
+    padding: 5px;
+    margin-left: 5px;
+}
+
+.Home-btn {
+    color: black;
+    background-color: white;
+    margin-left: 30px;
+    font-size: medium;
+    display: flex;
+    border-radius: 5px;
+    padding: 3px;
+    text-shadow: black;
+    box-shadow: black;
+    margin-bottom: 5px;
+}
+
+.image-container {
+    width: 700px;
+    height: 400px;
+    background-image: 'business.jpg';
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 20px;
+    margin-right: 40px;
+}
+
+.Account-btn {
+    color: white;
+    background-color: orangered;
+    border-radius: 5px;
+    padding: 5px;
+    margin-right: 20px;
+}
+............
+app.component .html
+<app-home></app-home>
+<router-outlet></router-outlet>
+.........
+index.html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Angularproject</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>
+...................
